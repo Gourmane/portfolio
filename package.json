@@ -1,0 +1,25 @@
+{
+  "name": "moskurfolio-clone",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "three": "0.182.0",
+    "@react-three/fiber": "9.4.2",
+    "@react-three/drei": "10.7.6",
+    "lucide-react": "0.562.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@vitejs/plugin-react": "^5.0.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  }
+}
