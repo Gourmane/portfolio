@@ -1,10 +1,23 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { MeshDistortMaterial, Float, PerspectiveCamera } from '@react-three/drei';
 import * as THREE from 'three';
 
 const AbstractShape = () => {
     const meshRef = useRef<THREE.Mesh>(null);
+    const [accentColor, setAccentColor] = useState('#FFD233');
+
+    useEffect(() => {
+        const updateColor = () => {
+          const color = getComputedStyle(document.documentElement).getPropertyValue('--brand-primary').trim();
+          if (color) setAccentColor(color);
+        };
+
+        updateColor();
+        const observer = new MutationObserver(updateColor);
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+        return () => observer.disconnect();
+    }, []);
 
     useFrame((state) => {
         if (meshRef.current) {
@@ -18,7 +31,7 @@ const AbstractShape = () => {
             <mesh ref={meshRef}>
                 <torusKnotGeometry args={[1, 0.3, 128, 32]} />
                 <MeshDistortMaterial
-                    color="#FFD233"
+                    color={accentColor}
                     speed={3}
                     distort={0.4}
                     radius={1}

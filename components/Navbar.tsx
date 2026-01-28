@@ -27,8 +27,8 @@ export const Navbar: React.FC = () => {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center z-50">
             <a href="#" className="group flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-brand-surface flex items-center justify-center border border-white/10 group-hover:border-brand-orange transition-colors duration-300 shadow-[0_0_10px_rgba(0,0,0,0.2)] group-hover:shadow-[0_0_15px_rgba(255,210,51,0.4)]">
-                <span className="w-2.5 h-2.5 bg-brand-orange rounded-full shadow-[0_0_5px_#FFD233]"></span>
+              <div className="w-8 h-8 rounded-full bg-brand-surface flex items-center justify-center border border-white/10 group-hover:border-brand-orange transition-colors duration-300 shadow-[0_0_10px_rgba(0,0,0,0.2)] group-hover:shadow-[0_0_15px_rgba(var(--brand-primary-rgb),0.4)]">
+                <span className="w-2.5 h-2.5 bg-brand-orange rounded-full shadow-[0_0_5px_var(--brand-primary)]"></span>
               </div>
               <span className="text-white font-bold text-lg tracking-wide group-hover:text-brand-orange transition-colors">
                 MOSTAFA.

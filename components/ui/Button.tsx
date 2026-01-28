@@ -14,13 +14,13 @@ export const Button: React.FC<ButtonProps> = ({
   size = 'md',
   ...props 
 }) => {
-  const baseStyles = "inline-flex items-center justify-center font-semibold transition-all duration-300 rounded-full tracking-tight relative overflow-hidden";
+  const baseStyles = "inline-flex items-center justify-center font-semibold transition-all duration-300 rounded-full tracking-tight relative overflow-hidden group";
   
   const variants = {
-    primary: "bg-[#FFD233] text-[#0B0B0B] hover:bg-[#E6BC2D] hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(255,210,51,0.2)]",
-    secondary: "bg-brand-surface border border-white/10 text-white hover:bg-white/5 hover:border-[#FFD233]/50 hover:shadow-[0_0_15px_rgba(255,210,51,0.1)]",
-    outline: "border border-white/10 text-white hover:bg-[#FFD233]/10 hover:border-[#FFD233] hover:text-[#FFD233] hover:shadow-[0_0_15px_rgba(255,210,51,0.1)]",
-    ghost: "bg-transparent text-current hover:bg-white/5 hover:text-[#FFD233]",
+    primary: "bg-brand-orange text-brand-dark hover:bg-brand-red hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(var(--brand-primary-rgb),0.2)]",
+    secondary: "bg-brand-surface border border-white/10 text-white hover:bg-white/5 hover:border-brand-orange/50 hover:shadow-[0_0_15px_rgba(var(--brand-primary-rgb),0.1)]",
+    outline: "border border-white/10 text-white hover:bg-brand-orange/10 hover:border-brand-orange hover:text-brand-orange hover:shadow-[0_0_15px_rgba(var(--brand-primary-rgb),0.1)]",
+    ghost: "bg-transparent text-current hover:bg-white/5 hover:text-brand-orange",
   };
 
   const sizes = {

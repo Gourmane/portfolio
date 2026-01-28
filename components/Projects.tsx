@@ -71,7 +71,7 @@ export const Projects: React.FC = () => {
                       </div>
                     </div>
                     <div className="translate-y-[-10px] opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                      <div className="bg-brand-orange text-brand-dark p-3 rounded-full shadow-[0_0_20px_rgba(255,210,51,0.4)] hover:scale-110 transition-transform cursor-pointer">
+                      <div className="bg-brand-orange text-brand-dark p-3 rounded-full shadow-[0_0_20px_rgba(var(--brand-primary-rgb),0.4)] hover:scale-110 transition-transform cursor-pointer">
                         <ArrowUpRight size={24} />
                       </div>
                     </div>
