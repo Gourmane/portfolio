@@ -10,8 +10,10 @@ export const About: React.FC = () => {
 
         {/* Section Header */}
         <ScrollReveal variant="fade-up" className="flex flex-col items-center mb-20">
-          <span className="text-sm font-bold tracking-[0.3em] text-brand-orange uppercase mb-4 drop-shadow-[0_0_10px_rgba(255,210,51,0.3)]">Who am I</span>
-          <div className="w-12 h-1 bg-white/10 rounded-full"></div>
+          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-tighter leading-none mb-6">
+            About <span className="text-brand-orange">Me</span>
+          </h2>
+          <div className="h-1.5 w-20 bg-brand-orange/50 mx-auto rounded-full" />
         </ScrollReveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
