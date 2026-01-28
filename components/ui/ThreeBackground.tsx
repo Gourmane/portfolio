@@ -1,10 +1,23 @@
-import React, { useRef, useMemo } from 'react';
+import React, { useRef, useMemo, useState, useEffect } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Points, PointMaterial } from '@react-three/drei';
 import * as THREE from 'three';
 
 const ParticleField = () => {
   const ref = useRef<THREE.Points>(null);
+  const [accentColor, setAccentColor] = useState('#FFD233');
+
+  useEffect(() => {
+    const updateColor = () => {
+      const color = getComputedStyle(document.documentElement).getPropertyValue('--brand-primary').trim();
+      if (color) setAccentColor(color);
+    };
+
+    updateColor();
+    const observer = new MutationObserver(updateColor);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+    return () => observer.disconnect();
+  }, []);
   
   // Generate particles
   const particles = useMemo(() => {
@@ -35,7 +48,7 @@ const ParticleField = () => {
     >
       <PointMaterial
         transparent
-        color="#FFD233"
+        color={accentColor}
         size={0.03}
         sizeAttenuation={true}
         depthWrite={false}

@@ -173,7 +173,7 @@ const KeyCapContent = ({ skill }: { skill: SkillKey }) => {
             )}
           </div>
           {/* LED Indicator */}
-          <div className="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-brand-blue/30 group-hover:bg-brand-orange transition-all duration-300 shadow-[0_0_8px_rgba(255,210,51,0)] group-hover:shadow-[0_0_8px_rgba(255,210,51,0.5)]"></div>
+          <div className="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-brand-blue/30 group-hover:bg-brand-orange transition-all duration-300 shadow-[0_0_8px_rgba(var(--brand-primary-rgb),0)] group-hover:shadow-[0_0_8px_rgba(var(--brand-primary-rgb),0.5)]"></div>
         </div>
 
         {/* Back: Skill Name */}

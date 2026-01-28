@@ -28,7 +28,7 @@ export const Hero: React.FC = () => {
 
         <ScrollReveal variant="fade-up" delay={0} priority>
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-brand-surface/50 mb-8 backdrop-blur-sm shadow-[0_0_15px_rgba(0,0,0,0.2)] hover:border-brand-orange/50 transition-colors duration-300">
-            <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse shadow-[0_0_10px_#FFD233]"></span>
+            <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse shadow-[0_0_10px_rgba(var(--brand-primary-rgb),0.5)]"></span>
             <span className="text-xs font-semibold text-brand-ice tracking-widest uppercase">Available for work</span>
           </div>
         </ScrollReveal>

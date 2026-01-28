@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { MeshDistortMaterial, Float, Sphere, MeshWobbleMaterial } from '@react-three/drei';
 import * as THREE from 'three';
@@ -11,8 +11,26 @@ interface FloatingShapeProps {
     distort?: number;
 }
 
-const Shape = ({ type, color = "#FFD233", size = 1, speed = 1, distort = 0.3 }: FloatingShapeProps) => {
+const Shape = ({ type, color, size = 1, speed = 1, distort = 0.3 }: FloatingShapeProps) => {
     const meshRef = useRef<THREE.Mesh>(null);
+    const [accentColor, setAccentColor] = useState(color || '#FFD233');
+
+    useEffect(() => {
+        if (color) {
+            setAccentColor(color);
+            return;
+        }
+        
+        const updateColor = () => {
+          const c = getComputedStyle(document.documentElement).getPropertyValue('--brand-primary').trim();
+          if (c) setAccentColor(c);
+        };
+
+        updateColor();
+        const observer = new MutationObserver(updateColor);
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+        return () => observer.disconnect();
+    }, [color]);
 
     useFrame((state) => {
         if (meshRef.current) {
@@ -30,14 +48,14 @@ const Shape = ({ type, color = "#FFD233", size = 1, speed = 1, distort = 0.3 }: 
 
                 {type === 'sphere' ? (
                     <MeshDistortMaterial
-                        color={color}
+                        color={accentColor}
                         speed={2}
                         distort={distort}
                         radius={size}
                     />
                 ) : (
                     <MeshWobbleMaterial
-                        color={color}
+                        color={accentColor}
                         speed={2}
                         factor={distort}
                     />

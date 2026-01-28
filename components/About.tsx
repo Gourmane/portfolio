@@ -64,7 +64,7 @@ export const About: React.FC = () => {
 
             <p>
               From designing responsive interfaces to developing back-end logic, I enjoy turning ideas into {' '}
-              <span className="inline-block px-3 py-1 mx-1 rounded-lg bg-brand-orange/10 text-brand-orange border border-brand-orange/30 font-semibold transform rotate-1 shadow-[0_0_15px_rgba(255,210,51,0.1)] whitespace-nowrap hover:bg-brand-orange/20 hover:border-brand-orange/50 transition-all cursor-default">
+              <span className="inline-block px-3 py-1 mx-1 rounded-lg bg-brand-orange/10 text-brand-orange border border-brand-orange/30 font-semibold transform rotate-1 shadow-[0_0_15px_rgba(var(--brand-primary-rgb),0.1)] whitespace-nowrap hover:bg-brand-orange/20 hover:border-brand-orange/50 transition-all cursor-default">
                 functional applications
               </span>.
             </p>
@@ -91,4 +91,3 @@ export const About: React.FC = () => {
     </section>
   );
 };
-

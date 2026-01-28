@@ -19,8 +19,8 @@ export const Footer: React.FC = () => {
           </p>
 
           <a
-            href="mh.gourmane@gmail.com"
-            className="group relative inline-flex items-center gap-3 px-10 py-5 bg-brand-orange text-brand-dark rounded-full font-bold text-lg tracking-tight hover:bg-brand-red transition-all duration-300 shadow-[0_0_30px_rgba(255,210,51,0.15)] hover:shadow-[0_0_50px_rgba(255,210,51,0.3)] transform hover:-translate-y-1"
+            href="mailto:mh.gourmane@gmail.com"
+            className="group relative inline-flex items-center gap-3 px-10 py-5 bg-brand-orange text-brand-dark rounded-full font-bold text-lg tracking-tight hover:bg-brand-red transition-all duration-300 shadow-[0_0_30px_rgba(var(--brand-primary-rgb),0.15)] hover:shadow-[0_0_50px_rgba(var(--brand-primary-rgb),0.3)] transform hover:-translate-y-1"
           >
             <span>Start a conversation</span>
             <Mail size={20} className="group-hover:translate-x-1 transition-transform" />
