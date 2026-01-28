@@ -34,20 +34,20 @@ export const Projects: React.FC = () => {
       <div className="max-w-6xl mx-auto">
 
         {/* Header */}
-        <ScrollReveal variant="fade-up" className="mb-20">
+        <ScrollReveal variant="fade-up" className="mb-20 flex flex-col items-center text-center">
           <h2 className="text-5xl md:text-7xl font-bold text-white tracking-tighter mb-6 leading-none">
             Selected <span className="text-brand-orange">Works</span>
           </h2>
-          <p className="text-lg text-brand-text max-w-lg mb-8">
+          <p className="text-lg text-brand-text max-w-lg mb-8 mx-auto">
             A collection of projects where I've blended technical precision with innovative design thinking to solve complex problems.
           </p>
-          <div className="h-1.5 w-24 bg-white/10 rounded-full overflow-hidden">
+          <div className="h-1.5 w-24 bg-white/10 rounded-full overflow-hidden mx-auto">
             <div className="h-full w-12 bg-brand-orange/80 rounded-full" />
           </div>
         </ScrollReveal>
 
         {/* Project Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
           {projects.map((project, index) => (
             <ScrollReveal key={project.id} variant="fade-up" delay={index * 0.1}>
               <TiltCard className="group h-full rounded-[2.5rem] bg-brand-surface/40 backdrop-blur-xl border border-white/10 overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.3)] hover:border-brand-orange/30 transition-all duration-500">
